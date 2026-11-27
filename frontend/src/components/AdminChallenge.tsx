@@ -110,6 +110,7 @@ export default function AdminChallenge({ onClose, onAuthenticated }: { onClose: 
       ) : (
         <form className={styles.form} onSubmit={authenticate}>
           <label htmlFor="admin-code">Administrator Access Code</label>
+          <p>Enter "malunggay cheese pandesal" to proceed</p>
           <input id="admin-code" type="password" value={code} onChange={(e) => setCode(e.target.value)} autoFocus />
           {message && <p className={styles.error}>{message}</p>}
           <button type="submit" className={styles.primary}>Unlock Admin Panel</button>
